@@ -1,0 +1,12 @@
+{
+ "id": "20261202-101429-reel",
+ "title": "수직 벽면에서 DTM이 비는 이유",
+ "kind": "reel",
+ "media": "reel",
+ "caption": "[스캔 릴스 #5] 지면 점만으로 만든 DTM에는 수직 벽면이 비어 있었습니다.\n\n지면 점만 쓰면 담장 옆면은 사진에서 오려 낸 듯 구멍이 납니다. 그래서 지면이 아닌 점 중 남길 부분을 따로 떼어 메시로 만들고, 기존 DTM에 덧붙였습니다.\n\n그 결과 벽면과 둑의 단차가 메시에 그대로 살아납니다. 분류 결과만 믿지 않고 필요한 점을 더해 지형 모델의 빈틈을 줄이는 방법입니다.\n\n지형 모델링을 맡고 계신 분은 DM이나 프로필 링크로 연락 주세요.\n\n전체 과정은 유튜브 @blueyes3d 에서 보실 수 있습니다.\n\nLeica Geosystems 한국 공식대리점 (주)블루아이즈\n📩 sales@blueyes.kr\n📞 070-8667-4865\n🌐 www.blueyes.kr\n\n#Leica #Cyclone3DR #DTM #포인트클라우드 #RTC360 #블루아이즈",
+ "publish_at": "2026-12-08T00:20:15Z",
+ "images": [
+  "queue/20261202-101429-reel/reel.mp4"
+ ],
+ "cover": "queue/20261202-101429-reel/cover.jpg"
+}
